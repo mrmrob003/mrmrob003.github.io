@@ -12,7 +12,7 @@ This website is my personal knowledge space: a collection of ideas, notes, resea
 
 ## Explore
 
-**[Articles](./notes/Articles/)** — Notes and articles on topics that interest me, including AI, machine learning, mathematics, research, and technology.
+**[Articles](./Notes/Articles/)** — Notes and articles on topics that interest me, including AI, machine learning, mathematics, research, and technology.
 
 You can also find me on [LinkedIn](https://www.linkedin.com/in/robert-william-moerman/) or explore my [GitHub projects](https://github.com/mrmrob003).
 
